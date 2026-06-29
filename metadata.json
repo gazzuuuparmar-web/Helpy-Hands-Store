@@ -1,0 +1,6 @@
+{
+  "name": "Helpy Hands Store",
+  "description": "Premium Affiliate Product Hub to find the best curated electronics, kitchen tools, gadgets, and home essentials with intelligent AI shopping assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
